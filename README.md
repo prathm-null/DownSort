@@ -32,7 +32,7 @@ DownSort uses `watchdog` to react to Windows file-system events instead of polli
 ## Setup
 
 ```bash
-git clone [https://github.com/prathm-null/DownSort.git](https://github.com/prathm-null/DownSort.git)
+git clone https://github.com/prathm-null/DownSort.git
 cd DownSort
 python -m venv .venv
 .venv\Scripts\activate

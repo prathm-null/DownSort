@@ -21,6 +21,14 @@ DownSort uses `watchdog` to react to Windows file-system events instead of polli
 - `watcher.py` — `watchdog` event listener for created, modified, and renamed files
 - `downsort_ui.py` — Tkinter interface and Windows startup toggle
 
+## Download & Install (Windows)
+
+1. Download **`DownSort_Setup_v1.0.exe`** from the [Latest Release](https://github.com/prathm-null/DownSort/releases/latest).
+2. Run the installer and follow the setup wizard (no Python installation required).
+3. Launch **DownSort** from your Start Menu or Desktop shortcut.
+
+> **Note:** Because this release is not signed with a paid EV code-signing certificate, Windows SmartScreen may show *"Windows protected your PC"*. Click **More info → Run anyway** to proceed.
+
 ## Setup
 
 ```bash
